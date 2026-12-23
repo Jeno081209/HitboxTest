@@ -1,0 +1,17 @@
+{
+  "type": "preload-native",
+  "name": "碰撞箱测试",
+  "author": "Jeno081209",
+  "description": "测试用：按配置扩大实体碰撞箱并渲染，用于验证'扩大 hitbox 是否让攻击更容易'。",
+  "version": "0.9.9",
+  "entry": "libhitboxtest.so",
+  "minecraft_versions": [
+    "1.26.66.*",
+    "26.66.*",
+    "1.26.6*",
+    "26.6*"
+  ],
+  "overwrite_files": [],
+  "overwrite_folders": [],
+  "icon": "icon.png"
+}
